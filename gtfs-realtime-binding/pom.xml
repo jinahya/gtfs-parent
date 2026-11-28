@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <parent>
+    <groupId>io.github.jinahya</groupId>
+    <artifactId>gtfs-parent</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+  </parent>
+
+  <artifactId>gtfs-realtime-binding</artifactId>
+
+  <name>${project.artifactId}</name>
+  <description>Utilities for the GTFS Realtime bindings of MobilityData</description>
+
+  <dependencies>
+    <!-- the classes generated from the official gtfs-realtime.proto (package com.google.transit.realtime) -->
+    <dependency>
+      <groupId>org.mobilitydata</groupId>
+      <artifactId>gtfs-realtime-bindings</artifactId>
+    </dependency>
+    <!-- for GtfsRealtimeJson only -->
+    <dependency>
+      <groupId>com.google.protobuf</groupId>
+      <artifactId>protobuf-java-util</artifactId>
+      <optional>true</optional>
+    </dependency>
+
+    <dependency>
+      <groupId>org.junit.jupiter</groupId>
+      <artifactId>junit-jupiter</artifactId>
+      <scope>test</scope>
+    </dependency>
+  </dependencies>
+</project>
